@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.sheetjs.com; worker-src blob:; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>PDF to Excel – ReconAudit</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="brand" href="index.html"><span class="mk" aria-hidden="true">✓</span>ReconAudit</a><a class="tnav" href="index.html#contact">Contact</a></header><main class="sheet narrow">
+<a class="back" href="index.html">Back to start</a>
+<h1>Convert PDF to Excel</h1>
+<ol class="steps">
+<li><h2>Upload a PDF</h2><label class="drop"><input type="file" id="f_pdf" accept=".pdf"><b>PDF file</b><span class="fn">Choose or drop a file</span><small>Text-based PDFs only. Scanned images need OCR, which this tool does not do.</small></label></li>
+<li><h2>Check the preview</h2><p id="info">Nothing converted yet.</p><div class="scroll"><table id="pv"></table></div></li>
+<li><h2>Download the spreadsheet</h2><div class="btns"><button id="dl" class="go" hidden>Download Excel file</button></div><p id="err" role="alert"></p></li>
+</ol></main>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="lib.js" defer></script>
+<script src="convert.js" defer></script></body></html>
