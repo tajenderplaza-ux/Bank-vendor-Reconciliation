@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; worker-src blob:; style-src 'self'; img-src 'self' data:; connect-src https://cdn.jsdelivr.net https://raw.githubusercontent.com https://huggingface.co https://*.huggingface.co https://hf.co https://*.hf.co; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>CV and cover letter – ReconAudit</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="brand" href="index.html"><span class="mk" aria-hidden="true">✓</span>ReconAudit</a><a class="tnav" href="index.html#contact">Contact</a></header>
+<main class="sheet"><a class="back" href="index.html">Back to start</a>
+<h1>CV and cover letter</h1>
+<p class="lead">Answer a few questions and get a clean CV and a matching cover letter. The writing happens on your device and nothing is uploaded.</p>
+<div class="cvgrid"><aside><div id="chat" class="chat"></div><div id="ctl" class="ctl"></div></aside>
+<section><div class="bar"><div class="btns"><button id="t1" class="go">CV</button><button id="t2" class="alt">Cover letter</button></div><div class="btns"><button id="pr" class="alt">Save as PDF</button><button id="wd" class="alt">Word</button><button id="cp" class="alt">Copy</button></div></div>
+<div class="bar"><small>On-device AI (experimental, about 1 GB download once):</small><div class="btns"><button class="alt" data-ai="sum">Polish summary</button><button class="alt" data-ai="exp">Polish experience</button><button class="alt" data-ai="ltr">Polish letter</button></div></div>
+<p id="ai" class="note"></p><p id="err" role="alert"></p>
+<article id="cvd" class="paper" contenteditable="true"><p class="note">Your CV appears here after you answer the questions.</p></article>
+<article id="ltr" class="paper" contenteditable="true" hidden></article></section></div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="lib.js" defer></script><script src="cv.js" defer></script></body></html>

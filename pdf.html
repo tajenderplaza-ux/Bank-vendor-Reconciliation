@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdnjs.cloudflare.com; worker-src blob:; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>PDF editor – ReconAudit</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="brand" href="index.html"><span class="mk" aria-hidden="true">✓</span>ReconAudit</a><a class="tnav" href="index.html#contact">Contact</a></header>
+<main class="sheet"><a class="back" href="index.html">Back to start</a>
+<h1>Edit a PDF</h1>
+<p class="lead">Add text, white out, highlight, draw, sign and delete pages. Your PDF stays on this computer.</p>
+<p><label class="drop"><input type="file" id="f_pdf" accept=".pdf"><b>Choose a PDF</b><span class="fn">Choose or drop a file</span><small>Text uses Helvetica, so Latin letters only. Scanned PDFs can be marked up too.</small></label></p>
+<p id="err" role="alert"></p>
+<div id="ed" hidden>
+<div class="tbar"><button class="alt" data-t="text">Text</button><button class="alt" data-t="white">Whiteout</button><button class="alt" data-t="high">Highlight</button><button class="alt" data-t="pen">Draw</button><label class="alt up">Image<input type="file" id="f_img" accept="image/png,image/jpeg"></label>
+<input type="color" id="co" value="#000000" title="Colour"><input type="number" id="sz" value="14" min="6" max="72" title="Text size"><button class="alt" id="un">Undo</button><button class="alt" id="dp">Delete page</button><button class="go" id="dl">Download PDF</button></div>
+<div class="tbar"><button class="alt" id="pr">Previous</button><span id="pi"></span><button class="alt" id="nx">Next</button></div>
+<div id="stage" class="stage"><div id="pg" class="pg"><canvas id="pv"></canvas><canvas id="ov"></canvas></div></div>
+</div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="lib.js" defer></script><script src="pdfedit.js" defer></script></body></html>
